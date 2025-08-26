@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sty.css">
+    <title>gruds</title>
+</head>
+<body>
+    <div class="cruds">
+        <div class="head">
+            <h2>cruds</h2>
+            <h3>creat read update delet search</h3>
+        </div>
+        <div class="inputs">
+            <input type="text" id="title"  placeholder="title">
+            <div class="price">
+                <input onkeyup="gettotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="gettotal()" type="number" id="taxes" placeholder="taxes">
+                <input onkeyup="gettotal()" type="number" id="ads" placeholder="ads">
+                <input onkeyup="gettotal()" type="number" id="discount" placeholder="discount">
+                <small id="total"></small>
+            </div>
+            <input type="text" id="count"  placeholder="count">
+            <input type="text" id="category"  placeholder="category">
+            <button id="submit">Creat</button>
+
+        </div>
+        <div class="outputs">
+            <div class="serch1">
+                <input onkeyup="search222(this.value)" type="text" id="search"  placeholder="search">
+                <div class="btnchearch">   
+                <button onclick="search111(this.id)" id="searchtitle">search by title</button>
+                <button  onclick="search111(this.id)"  id="searchcategory">search by category</button>
+                </div>
+
+            </div>
+            <div>
+
+
+
+                <div id="Delete">
+                   
+                </div>
+                <table>
+                    <tr>
+                        <th>id</th>
+                        <th>title</th> 
+                        <th>price</th>
+                        <th>axes</th>
+                        <th>ads</th>
+                        <th>discount</th>
+                        <th>total</th>
+                        <th>count</th>
+                        <th>category</th>
+                        <th>update</th>
+                        <th>DELETE</th>
+                    </tr>
+                    <tbody id="tbody"> 
+                   
+                    </tbody>
+                
+                </table>
+            </div>
+
+        </div>
+        
+
+    
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
